@@ -452,9 +452,9 @@ const Header = () => {
         position="sticky" 
         elevation={0}
         sx={{ 
-          backgroundColor: "#ffffff",
-          borderBottom: "1px solid rgba(0,0,0,0.08)",
-          boxShadow: "0 2px 4px rgba(0,0,0,0.06), 0 1px 2px rgba(0,0,0,0.04)",
+          background: "linear-gradient(120deg, #0F172A, #020617)",
+          borderBottom: "1px solid rgba(148,163,184,0.35)",
+          boxShadow: "0 20px 60px rgba(15,23,42,0.65)",
           zIndex: 1300,
           top: 0,
         }}
@@ -480,7 +480,7 @@ const Header = () => {
             to="/"
             sx={{ 
               flexGrow: { xs: 1, md: 0 },
-              color: "#226DB4",
+              color: "#E5E7EB",
               textDecoration: "none",
               fontWeight: 700,
               mr: { md: 4 },
@@ -488,11 +488,11 @@ const Header = () => {
               letterSpacing: "-0.01em",
               transition: "color 0.2s ease",
               "&:hover": {
-                color: "#1A5A8F",
+                color: "#FFFFFF",
               },
             }}
           >
-            Reyanshops
+            Reyansh
           </Typography>
 
           {/* Desktop Navigation */}
@@ -508,20 +508,22 @@ const Header = () => {
                       onClick={(e) => handleMenuOpen(e, group.key)}
                       sx={{
                         mx: 0.5,
-                        py: 1.25,
-                        px: 2.5,
-                        borderRadius: 1.5,
+                        py: 1.1,
+                        px: 2.4,
+                        borderRadius: 999,
                         textTransform: "none",
                         fontWeight: 500,
-                        fontSize: "0.9375rem",
-                        backgroundColor: isGroupActive(group) ? "rgba(34, 109, 180, 0.08)" : "transparent",
-                        color: isGroupActive(group) ? "#226DB4" : "#666666",
+                        fontSize: "0.9rem",
+                        backgroundColor: isGroupActive(group)
+                          ? "rgba(148, 163, 184, 0.25)"
+                          : "transparent",
+                        color: isGroupActive(group) ? "#F9FAFB" : "#CBD5F5",
                         border: "none",
                         minWidth: "auto",
                         transition: "all 0.2s cubic-bezier(0.4, 0, 0.2, 1)",
                         "&:hover": {
-                          backgroundColor: "rgba(34, 109, 180, 0.06)",
-                          color: "#226DB4",
+                          backgroundColor: "rgba(148, 163, 184, 0.2)",
+                          color: "#FFFFFF",
                           textDecoration: "none",
                         },
                       }}
