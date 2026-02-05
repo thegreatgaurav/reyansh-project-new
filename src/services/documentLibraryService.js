@@ -1,11 +1,7 @@
 import sheetService from './sheetService';
 import config from '../config/config';
 
-class DocumentLibraryService {
-  constructor() {
-    this.sheetName = 'DocumentLibrary';
-    this.initializeSheet();
-  }
+
 
   // Initialize the DocumentLibrary sheet with proper structure
   async initializeSheet() {
